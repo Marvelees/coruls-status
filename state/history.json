@@ -230,26 +230,26 @@
   },
   "services": {
     "www": {
-      "state": "outage",
-      "failures": 14
+      "state": "operational",
+      "failures": 0
     },
     "auth": {
-      "state": "outage",
-      "failures": 14
+      "state": "operational",
+      "failures": 0
     },
     "aphelion": {
-      "state": "outage",
-      "failures": 14
+      "state": "operational",
+      "failures": 0
     },
     "ephemeris": {
-      "state": "outage",
-      "failures": 14
+      "state": "operational",
+      "failures": 0
     },
     "api": {
-      "state": "outage",
-      "failures": 14
+      "state": "operational",
+      "failures": 0
     }
   },
-  "issue": 3,
+  "issue": null,
   "since": "2026-10-30"
 }
