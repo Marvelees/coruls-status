@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-03",
+  "checkedOn": "2026-12-04",
   "days": {
     "2026-10-31": {
       "www": {
@@ -243,28 +243,45 @@
       "api": {
         "outage": 140
       }
+    },
+    "2026-12-04": {
+      "www": {
+        "outage": 5
+      },
+      "auth": {
+        "outage": 5
+      },
+      "aphelion": {
+        "outage": 5
+      },
+      "ephemeris": {
+        "outage": 5
+      },
+      "api": {
+        "outage": 5
+      }
     }
   },
   "services": {
     "www": {
       "state": "outage",
-      "failures": 28
+      "failures": 29
     },
     "auth": {
       "state": "outage",
-      "failures": 28
+      "failures": 29
     },
     "aphelion": {
       "state": "outage",
-      "failures": 28
+      "failures": 29
     },
     "ephemeris": {
       "state": "outage",
-      "failures": 28
+      "failures": 29
     },
     "api": {
       "state": "outage",
-      "failures": 28
+      "failures": 29
     }
   },
   "issue": 4,
