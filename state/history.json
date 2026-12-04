@@ -246,42 +246,42 @@
     },
     "2026-12-04": {
       "www": {
-        "outage": 30
+        "outage": 35
       },
       "auth": {
-        "outage": 30
+        "outage": 35
       },
       "aphelion": {
-        "outage": 30
+        "outage": 35
       },
       "ephemeris": {
-        "outage": 30
+        "outage": 35
       },
       "api": {
-        "outage": 30
+        "outage": 35
       }
     }
   },
   "services": {
     "www": {
       "state": "outage",
-      "failures": 34
+      "failures": 35
     },
     "auth": {
       "state": "outage",
-      "failures": 34
+      "failures": 35
     },
     "aphelion": {
       "state": "outage",
-      "failures": 34
+      "failures": 35
     },
     "ephemeris": {
       "state": "outage",
-      "failures": 34
+      "failures": 35
     },
     "api": {
       "state": "outage",
-      "failures": 34
+      "failures": 35
     }
   },
   "issue": 4,
